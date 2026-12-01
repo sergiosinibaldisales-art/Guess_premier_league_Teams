@@ -109,16 +109,16 @@ round,date_original,home,away,hg,ag,date_played,source,h_shots,a_shots,h_sot,a_s
 11,2026-11-21,Man City,Fulham,1,1,2026-11-21,football-data.co.uk,15.0,5.0,3.0,4.0,8.0,6.0,8.0,11.0,1.0,3.0,0.0,0.0,0.0,1.0,T Bramall,1.36,5.3,7.4,,,jogado
 11,2026-11-21,Newcastle,Arsenal,2,2,2026-11-21,football-data.co.uk,12.0,13.0,3.0,4.0,6.0,3.0,20.0,7.0,3.0,3.0,0.0,0.0,0.0,1.0,C Kavanagh,6.0,4.38,1.51,,,jogado
 11,2026-11-21,Tottenham,Ipswich,2,0,2026-11-21,football-data.co.uk,18.0,11.0,9.0,3.0,8.0,6.0,17.0,17.0,4.0,1.0,0.0,0.0,1.0,0.0,R Jones,1.47,4.67,6.0,,,jogado
-12,2026-11-28,Arsenal,Man City,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-12,2026-11-28,Brighton,Newcastle,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-12,2026-11-28,Crystal Palace,Hull,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-12,2026-11-28,Everton,Liverpool,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-12,2026-11-28,Fulham,Bournemouth,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-12,2026-11-28,Ipswich,Aston Villa,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-12,2026-11-28,Leeds,Coventry,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-12,2026-11-28,Man United,Brentford,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-12,2026-11-28,Nott'm Forest,Chelsea,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-12,2026-11-28,Sunderland,Tottenham,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
+12,2026-11-28,Arsenal,Man City,2,2,2026-11-29,football-data.co.uk,13.0,15.0,5.0,5.0,6.0,3.0,18.0,14.0,4.0,4.0,0.0,0.0,1.0,1.0,J Brooks,2.03,3.71,3.36,,,jogado
+12,2026-11-28,Brighton,Newcastle,0,1,2026-11-29,football-data.co.uk,26.0,6.0,8.0,2.0,3.0,5.0,16.0,12.0,3.0,4.0,0.0,0.0,0.0,1.0,S Hooper,1.6,4.31,4.91,,,jogado
+12,2026-11-28,Crystal Palace,Hull,2,3,2026-11-29,football-data.co.uk,9.0,11.0,4.0,5.0,5.0,5.0,9.0,11.0,1.0,4.0,0.0,0.0,0.0,1.0,J Gillett,1.88,3.66,3.89,,,jogado
+12,2026-11-28,Everton,Liverpool,1,1,2026-11-29,football-data.co.uk,14.0,21.0,4.0,3.0,5.0,9.0,13.0,8.0,2.0,1.0,0.0,0.0,1.0,1.0,M Oliver,4.37,3.99,1.71,,,jogado
+12,2026-11-28,Fulham,Bournemouth,1,2,2026-11-29,football-data.co.uk,8.0,11.0,3.0,6.0,3.0,2.0,15.0,13.0,2.0,5.0,0.0,1.0,1.0,1.0,S Attwell,2.8,3.36,2.43,,,jogado
+12,2026-11-28,Ipswich,Aston Villa,2,2,2026-11-28,football-data.co.uk,14.0,21.0,5.0,8.0,4.0,7.0,16.0,11.0,2.0,5.0,0.0,0.0,1.0,2.0,M Salisbury,3.25,3.66,2.09,,,jogado
+12,2026-11-28,Leeds,Coventry,3,0,2026-11-28,football-data.co.uk,22.0,8.0,6.0,3.0,9.0,3.0,12.0,11.0,1.0,1.0,0.0,0.0,2.0,0.0,P Tierney,1.44,4.42,6.75,,,jogado
+12,2026-11-28,Man United,Brentford,0,4,2026-11-28,football-data.co.uk,25.0,12.0,8.0,4.0,5.0,5.0,9.0,17.0,3.0,1.0,0.0,0.0,0.0,2.0,R Jones,2.24,3.68,2.87,,,jogado
+12,2026-11-28,Nott'm Forest,Chelsea,3,2,2026-11-27,football-data.co.uk,10.0,9.0,7.0,3.0,1.0,2.0,15.0,11.0,2.0,3.0,0.0,0.0,1.0,0.0,A Madley,2.4,3.47,2.81,,,jogado
+12,2026-11-28,Sunderland,Tottenham,0,2,2026-11-29,football-data.co.uk,7.0,10.0,1.0,4.0,1.0,5.0,10.0,13.0,2.0,2.0,1.0,0.0,0.0,1.0,P Bankes,3.73,3.43,2.0,,,jogado
 13,2026-12-02,Aston Villa,Everton,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
 13,2026-12-02,Bournemouth,Brighton,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
 13,2026-12-02,Brentford,Arsenal,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
