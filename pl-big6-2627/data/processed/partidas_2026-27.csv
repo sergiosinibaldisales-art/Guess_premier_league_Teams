@@ -139,16 +139,16 @@ round,date_original,home,away,hg,ag,date_played,source,h_shots,a_shots,h_sot,a_s
 14,2026-12-05,Newcastle,Sunderland,0,1,2026-12-06,football-data.co.uk,20.0,5.0,4.0,3.0,16.0,0.0,13.0,16.0,3.0,3.0,1.0,0.0,0.0,1.0,P Tierney,1.72,3.64,4.87,,,jogado
 14,2026-12-05,Nott'm Forest,Brighton,0,0,2026-12-05,football-data.co.uk,14.0,16.0,2.0,1.0,5.0,4.0,9.0,10.0,1.0,2.0,0.0,0.0,0.0,0.0,C Kavanagh,3.06,3.27,2.34,,,jogado
 14,2026-12-05,Tottenham,Arsenal,1,1,2026-12-06,football-data.co.uk,13.0,10.0,4.0,4.0,3.0,3.0,16.0,12.0,2.0,1.0,0.0,0.0,1.0,0.0,M Oliver,3.83,3.54,1.94,,,jogado
-15,2026-12-12,Arsenal,Bournemouth,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-15,2026-12-12,Brighton,Everton,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-15,2026-12-12,Coventry,Aston Villa,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-15,2026-12-12,Crystal Palace,Man United,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-15,2026-12-12,Fulham,Brentford,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-15,2026-12-12,Hull,Tottenham,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-15,2026-12-12,Ipswich,Newcastle,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-15,2026-12-12,Liverpool,Leeds,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-15,2026-12-12,Man City,Chelsea,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
-15,2026-12-12,Sunderland,Nott'm Forest,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
+15,2026-12-12,Arsenal,Bournemouth,4,1,2026-12-13,football-data.co.uk,13.0,18.0,8.0,3.0,5.0,6.0,6.0,12.0,0.0,1.0,0.0,0.0,1.0,1.0,A Madley,1.59,4.04,5.36,,,jogado
+15,2026-12-12,Brighton,Everton,2,1,2026-12-13,football-data.co.uk,18.0,13.0,6.0,3.0,1.0,6.0,12.0,9.0,2.0,2.0,0.0,0.0,1.0,0.0,D England,1.72,3.8,4.62,,,jogado
+15,2026-12-12,Coventry,Aston Villa,0,6,2026-12-13,football-data.co.uk,14.0,17.0,0.0,8.0,4.0,6.0,11.0,10.0,2.0,2.0,0.0,0.0,0.0,2.0,J Gillett,3.73,3.58,1.95,,,jogado
+15,2026-12-12,Crystal Palace,Man United,2,1,2026-12-13,football-data.co.uk,9.0,25.0,4.0,8.0,0.0,10.0,10.0,11.0,2.0,1.0,0.0,0.0,1.0,0.0,S Hooper,3.03,3.67,2.18,,,jogado
+15,2026-12-12,Fulham,Brentford,0,2,2026-12-12,football-data.co.uk,22.0,13.0,7.0,4.0,8.0,2.0,13.0,9.0,3.0,1.0,0.0,0.0,0.0,2.0,C Kavanagh,2.97,3.43,2.3,,,jogado
+15,2026-12-12,Hull,Tottenham,2,0,2026-12-14,football-data.co.uk,11.0,21.0,5.0,6.0,5.0,12.0,14.0,9.0,4.0,3.0,0.0,0.0,2.0,0.0,T Harrington,4.47,3.6,1.79,,,jogado
+15,2026-12-12,Ipswich,Newcastle,0,3,2026-12-12,football-data.co.uk,13.0,12.0,2.0,3.0,5.0,4.0,12.0,11.0,4.0,2.0,0.0,0.0,0.0,3.0,P Bankes,3.65,3.5,1.98,,,jogado
+15,2026-12-12,Liverpool,Leeds,0,0,2026-12-12,football-data.co.uk,18.0,12.0,7.0,1.0,9.0,3.0,17.0,8.0,2.0,1.0,0.0,0.0,0.0,0.0,S Attwell,1.95,3.68,3.62,,,jogado
+15,2026-12-12,Man City,Chelsea,3,3,2026-12-12,football-data.co.uk,15.0,7.0,6.0,3.0,13.0,5.0,14.0,9.0,2.0,4.0,0.0,0.0,0.0,1.0,S Barrott,1.64,4.32,4.58,,,jogado
+15,2026-12-12,Sunderland,Nott'm Forest,2,2,2026-12-13,football-data.co.uk,13.0,13.0,3.0,5.0,3.0,2.0,12.0,19.0,2.0,3.0,0.0,0.0,1.0,1.0,R Jones,3.79,3.11,2.1,,,jogado
 16,2026-12-19,Arsenal,Man United,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
 16,2026-12-19,Bournemouth,Coventry,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
 16,2026-12-19,Brentford,Newcastle,,,,,,,,,,,,,,,,,,,,,,,,,a jogar
